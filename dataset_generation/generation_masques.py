@@ -1,7 +1,7 @@
 # ============================================================
 # GÉNÉRATION AUTOMATIQUE DE MASQUES — FRONT DE FEU
 # ============================================================
-# Entrée  : dossier de photos réelles d'incendie
+# Entrée  : dossier de photos générées
 # Sortie  : masques binaires (blanc=feu, noir=fond)jeeif
 # ============================================================
 
